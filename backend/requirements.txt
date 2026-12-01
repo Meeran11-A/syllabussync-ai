@@ -1,0 +1,8 @@
+flask
+flask-cors
+python-dotenv
+pymupdf
+google-generativeai
+firebase-admin
+gunicorn
+gunicorn

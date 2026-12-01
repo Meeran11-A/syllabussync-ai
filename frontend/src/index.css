@@ -1,0 +1,6 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-white text-slate-800 antialiased;font-family:Inter,system-ui,sans-serif}
+.card{@apply rounded-2xl border border-slate-200 bg-white p-5 shadow-sm}
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-xl bg-brand px-4 py-2 text-sm font-medium text-white transition hover:bg-brand-dark disabled:opacity-50}
+.btn-o{@apply inline-flex items-center gap-2 rounded-xl border border-slate-300 px-3 py-2 text-sm transition hover:bg-brand-light}
+.inp{@apply w-full rounded-xl border border-slate-300 px-3 py-2 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/20}
